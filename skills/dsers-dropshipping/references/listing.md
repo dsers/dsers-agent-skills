@@ -6,7 +6,7 @@ Use this guide when the user wants product titles, descriptions, variants, image
 
 Collect the product facts from the user, the supplier's page, or DSers: what it is, material, size and weight, variants, features, what is in the box, how it is used, who it is for, and the store's language, market, and tone.
 
-- Use only facts you have. Do not add materials, measurements, certifications, approvals, or claims such as "waterproof", "non-toxic", "BPA-free", "FDA approved", or "CE certified" unless the facts state them and the supplier can document them. Do not write medical claims such as "relieves pain" or "treats". If a fact is missing, ask or leave it out.
+- Use only facts you have. Do not add materials, measurements, certifications, approvals, or claims such as "waterproof", "non-toxic", "BPA-free", "FDA approved", or "CE certified" unless the facts state them and the supplier can document them. Do not write medical claims such as "relieves pain" or "treats". Do not add qualities or effects the facts do not state, such as "lightweight", "breathable", "comfortable", "durable", or "keeps you cool". If a fact is missing, ask or leave it out.
 - List the facts you need the user to confirm.
 
 ## What to remove from supplier listings
@@ -35,8 +35,8 @@ Collect the product facts from the user, the supplier's page, or DSers: what it 
 **Title**: start with what the product is, in the words shoppers search for, then its main difference, such as material, size, or use. Put the important words first, because search results and shopping ads often cut long titles. Offer two or three options with a one-line reason each.
 
 **Description**:
-1. One or two sentences on the main benefit.
-2. Bullet points that turn each feature into what it does for the customer.
+1. One or two sentences on what the product is and its main use, taken from the facts.
+2. Bullet points for the features the facts state. Add what a feature does for the customer only when the facts say it; otherwise list the feature on its own.
 3. Specifications: size, material, weight, and variants.
 4. What is in the box.
 5. Care, sizing, compatibility, or usage notes where relevant.
